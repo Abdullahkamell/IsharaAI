@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw & Experimental User Data (Privacy Protection)
+data/raw/
+data/external/*.csv
+!data/raw/.gitkeep
+
+# OS & IDE Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,65 @@
+Ishara AI - Static Model Evaluation Report
+Selected Model: SVM_RBF
+Benchmark Summary:
+{
+  "RandomForest": {
+    "accuracy": 0.9964,
+    "macro_f1": 0.9962,
+    "weighted_f1": 0.9964,
+    "train_sec": 1.08,
+    "infer_ms_per_sample": 0.0425
+  },
+  "MLP_NeuralNet": {
+    "accuracy": 0.9957,
+    "macro_f1": 0.9957,
+    "weighted_f1": 0.9957,
+    "train_sec": 2.06,
+    "infer_ms_per_sample": 0.0112
+  },
+  "SVM_RBF": {
+    "accuracy": 0.9986,
+    "macro_f1": 0.9985,
+    "weighted_f1": 0.9986,
+    "train_sec": 0.78,
+    "infer_ms_per_sample": 0.0884
+  }
+}
+
+Per-Class Classification Report:
+              precision    recall  f1-score   support
+
+        3ayn     1.0000    1.0000    1.0000        49
+         7a2     1.0000    1.0000    1.0000        41
+         9af     1.0000    1.0000    1.0000        51
+        Alef     1.0000    1.0000    1.0000        41
+         Ba2     1.0000    1.0000    1.0000        43
+        Chin     1.0000    1.0000    1.0000        41
+        DDad     1.0000    1.0000    1.0000        44
+         Dal     1.0000    1.0000    1.0000        43
+      Delete     1.0000    1.0000    1.0000        49
+         Fa2     1.0000    1.0000    1.0000        43
+      Finish     1.0000    1.0000    1.0000        49
+       Ghayn     1.0000    1.0000    1.0000        51
+         Ha2     1.0000    1.0000    1.0000        55
+         Jim     1.0000    1.0000    1.0000        44
+         Kaf     1.0000    0.9778    0.9888        45
+        Kha2     1.0000    1.0000    1.0000        45
+         Lam     1.0000    1.0000    1.0000        48
+         Mim     1.0000    1.0000    1.0000        43
+        Noon     1.0000    1.0000    1.0000        41
+         Ra2     1.0000    1.0000    1.0000        40
+        SSad     1.0000    1.0000    1.0000        42
+         Sin     1.0000    1.0000    1.0000        42
+       Space     1.0000    1.0000    1.0000        45
+        TTa2     1.0000    1.0000    1.0000        59
+       TTha2     1.0000    0.9762    0.9880        42
+         Ta2     1.0000    1.0000    1.0000        43
+        Tha2     1.0000    1.0000    1.0000        45
+        Thal     1.0000    1.0000    1.0000        44
+         Waw     0.9778    1.0000    0.9888        44
+         Ya2     1.0000    1.0000    1.0000        48
+        Zayn     0.9767    1.0000    0.9882        42
+
+    accuracy                         0.9986      1402
+   macro avg     0.9985    0.9985    0.9985      1402
+weighted avg     0.9986    0.9986    0.9986      1402
